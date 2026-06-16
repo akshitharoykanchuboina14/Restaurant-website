@@ -1,0 +1,808 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>MASALA MAGIC</title>
+
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+
+body{
+
+font-family:Georgia, serif;
+background:#f8f3ea;
+color:#3b2108;
+
+}
+
+
+/* NAVBAR */
+
+nav{
+
+position:fixed;
+top:0;
+width:100%;
+
+background:rgba(40,20,5,0.85);
+
+padding:25px 60px;
+
+display:flex;
+justify-content:space-between;
+align-items:center;
+
+z-index:100;
+
+}
+
+
+.logo{
+
+color:#f4c542;
+
+font-size:30px;
+
+letter-spacing:3px;
+
+}
+
+
+
+nav a{
+
+color:white;
+
+text-decoration:none;
+
+margin-left:30px;
+
+font-size:18px;
+
+}
+
+
+nav a:hover{
+
+color:#f4c542;
+
+}
+
+
+
+/* HERO */
+
+.hero{
+
+height:100vh;
+
+
+background:
+
+linear-gradient(
+rgba(0,0,0,.45),
+rgba(0,0,0,.45)
+),
+
+url("main.jpg");
+
+
+background-size:cover;
+
+background-position:center;
+
+
+display:flex;
+
+align-items:center;
+
+justify-content:center;
+
+
+text-align:center;
+
+color:white;
+
+}
+
+
+
+.hero h1{
+
+font-size:90px;
+
+letter-spacing:8px;
+
+color:#f4c542;
+
+animation:fade 2s;
+
+}
+
+
+.hero p{
+
+font-size:25px;
+
+margin-top:20px;
+
+}
+
+
+
+.btn{
+
+margin-top:30px;
+
+padding:15px 35px;
+
+background:#f4c542;
+
+color:#3b2108;
+
+border:none;
+
+border-radius:30px;
+
+font-size:18px;
+
+cursor:pointer;
+
+}
+
+
+.btn:hover{
+
+background:#8b0000;
+
+color:white;
+
+}
+
+
+
+/* ANIMATION */
+
+
+@keyframes fade{
+
+from{
+
+opacity:0;
+
+transform:translateY(30px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+
+
+
+
+
+section{
+
+padding:100px 10%;
+
+text-align:center;
+
+}
+
+
+
+h2{
+
+font-size:50px;
+
+color:#8b0000;
+
+margin-bottom:30px;
+
+}
+
+
+
+/* STORY */
+
+
+.about p{
+
+font-size:22px;
+
+line-height:1.8;
+
+}
+
+
+
+
+
+/* FOOD IMAGES */
+
+
+.food{
+
+display:flex;
+
+justify-content:center;
+
+gap:25px;
+
+flex-wrap:wrap;
+
+}
+
+
+.food img{
+
+width:330px;
+
+height:380px;
+
+object-fit:cover;
+
+border-radius:20px;
+
+transition:.4s;
+
+}
+
+
+
+.food img:hover{
+
+transform:scale(1.05);
+
+}
+
+
+
+
+
+
+/* MENU */
+
+
+.menu-list{
+
+display:flex;
+
+justify-content:center;
+
+gap:30px;
+
+flex-wrap:wrap;
+
+}
+
+
+
+.card{
+
+background:white;
+
+width:260px;
+
+padding:30px;
+
+border-radius:15px;
+
+box-shadow:0 5px 15px #ccc;
+
+}
+
+
+.card h3{
+
+color:#8b0000;
+
+font-size:25px;
+
+}
+
+
+
+
+/* OFFERS */
+
+
+.offers{
+
+background:white;
+
+}
+
+
+.offers p{
+
+font-size:22px;
+
+margin:15px;
+
+}
+
+
+
+
+
+/* WHY CHOOSE */
+
+
+.choose p{
+
+font-size:22px;
+
+margin:15px;
+
+}
+
+
+
+
+
+/* GALLERY */
+
+
+.gallery-box{
+
+display:flex;
+
+justify-content:center;
+
+gap:20px;
+
+flex-wrap:wrap;
+
+}
+
+
+
+.gallery-box img{
+
+width:250px;
+
+height:250px;
+
+object-fit:cover;
+
+border-radius:15px;
+
+transition:.4s;
+
+}
+
+
+.gallery-box img:hover{
+
+transform:scale(1.08);
+
+}
+
+
+
+
+
+/* REVIEWS */
+
+
+.reviews{
+
+background:white;
+
+}
+
+
+.reviews p{
+
+font-size:22px;
+
+margin:15px;
+
+}
+
+
+
+
+/* CONTACT */
+
+
+.contact{
+
+background:#3b2108;
+
+color:white;
+
+}
+
+
+
+.contact h2{
+
+color:#f4c542;
+
+}
+
+
+.contact p{
+
+font-size:20px;
+
+margin:15px;
+
+}
+
+
+
+
+
+/* WHATSAPP */
+
+
+.whatsapp{
+
+position:fixed;
+
+bottom:25px;
+
+right:25px;
+
+background:#25D366;
+
+color:white;
+
+padding:15px 25px;
+
+border-radius:30px;
+
+text-decoration:none;
+
+font-size:18px;
+
+}
+
+
+
+
+footer{
+
+background:#1d1008;
+
+color:white;
+
+padding:25px;
+
+text-align:center;
+
+}
+
+
+</style>
+
+</head>
+
+
+
+<body>
+
+
+
+<nav>
+
+
+<div class="logo">
+
+MASALA MAGIC
+
+</div>
+
+
+<div>
+
+<a href="#home">Home</a>
+
+<a href="#menu">Menu</a>
+
+<a href="#story">Story</a>
+
+<a href="#contact">Contact</a>
+
+</div>
+
+
+</nav>
+
+
+
+
+
+
+
+<section class="hero" id="home">
+
+
+<div>
+
+<h1>MASALA MAGIC</h1>
+
+
+<p>
+
+Where Tradition Meets Taste ✨
+
+</p>
+
+
+<button class="btn">
+
+Book a Table
+
+</button>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+<section class="about" id="story">
+
+
+<h2>Our Story</h2>
+
+
+<p>
+
+Welcome to Masala Magic, where traditional Indian
+spices meet modern dining. Every dish is prepared
+with fresh ingredients, authentic flavors and love.
+
+</p>
+
+
+</section>
+
+
+
+
+
+
+
+
+<section class="food">
+
+
+<img src="biryani.jpg">
+
+<img src="thalli.jpg">
+
+<img src="beverages.jpg">
+
+
+</section>
+
+
+
+
+
+
+
+
+<section class="menu" id="menu">
+
+
+<h2>Our Menu</h2>
+
+
+<div class="menu-list">
+
+
+<div class="card">
+
+<h3>Royal Biryani</h3>
+
+<p>Special aromatic spices</p>
+
+</div>
+
+
+<div class="card">
+
+<h3>Indian Thali</h3>
+
+<p>Traditional complete meal</p>
+
+</div>
+
+
+<div class="card">
+
+<h3>Tandoori</h3>
+
+<p>Smoky delicious flavors</p>
+
+</div>
+
+
+<div class="card">
+
+<h3>Beverages</h3>
+
+<p>Refreshing drinks</p>
+
+</div>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+
+<section class="offers">
+
+
+<h2>Special Offers</h2>
+
+
+<p>🍽️ Weekend Special - 20% Off</p>
+
+<p>🔥 Chef Special Dishes Every Day</p>
+
+
+</section>
+
+
+
+
+
+
+
+<section class="choose">
+
+
+<h2>Why Choose Us</h2>
+
+
+<p>✔ Fresh Ingredients</p>
+
+<p>✔ Authentic Indian Spices</p>
+
+<p>✔ Family Friendly Atmosphere</p>
+
+
+</section>
+
+
+
+
+
+
+
+
+<section>
+
+
+<h2>Food Gallery</h2>
+
+
+<div class="gallery-box">
+
+
+<img src="galaxy 1.jpg">
+
+<img src="galaxy 2.jpg">
+
+<img src="galaxy 3.jpg">
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+
+<section class="reviews">
+
+
+<h2>Customer Reviews</h2>
+
+
+<p>⭐⭐⭐⭐⭐</p>
+
+<p>"Delicious food and amazing service!"</p>
+
+<p>"Best place for family dining."</p>
+
+
+</section>
+
+
+
+
+
+
+
+
+<section class="contact" id="contact">
+
+
+<h2>Contact Us</h2>
+
+
+<p>📍 Location: Gajuwaka</p>
+
+<p>📞 Phone: +91 8074721377</p>
+
+<p>🕒 Open: 11 AM - 11 PM</p>
+
+
+</section>
+
+
+
+
+
+
+
+<a class="whatsapp" href="#">
+
+WhatsApp
+
+</a>
+
+
+
+
+
+
+<footer>
+
+© 2026 MASALA MAGIC Restaurant
+
+</footer>
+
+
+
+</body>
+
+</html>
